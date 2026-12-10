@@ -1,4 +1,5 @@
 """
+# Moo Housing scraper - updated by Teja (practice change)
 Moo Housing (moohousing.com) - availability scraper.  Python.   Output: Amber standard 13-column scraper CSV.
 
 SOURCE  : Next.js site. Property list from /sitemap.xml -> /properties/<slug>. The room data (units, rooms, price,
