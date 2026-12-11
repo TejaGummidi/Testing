@@ -39,7 +39,7 @@ import requests
 BASE = "https://www.moohousing.com"
 OUT_CSV = "moo_housing_scraper_output.csv"
 PROPERTY_FILTER = ""            # slug substring to test one property; "" = all
-DURATIONS = [7, 12]             # months
+DURATIONS = [6,8,12]             # months
 GREY_AS_SOLD_OUT = True         # site greys out far-future, non-Fall dates -> not_available
 WORKERS = 8                     # parallel page requests
 DEFAULT_CITY = "Los Angeles"
